@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1_Score
+Centralized Logistic Regression,0.8038379530916845,0.6475903614457831,0.5748663101604278,0.6090651558073654
